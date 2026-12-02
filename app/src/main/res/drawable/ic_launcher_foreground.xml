@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Graduation Cap / Scholar Hat -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M54,26 L78,37 L54,48 L30,37 Z" />
+
+    <!-- Cap Diamond Accent Highlight -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,28 L74,37 L54,46 L34,37 Z" />
+
+    <!-- Cap Base / Headband -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M38,42 L38,51 C38,58 45,61 54,61 C63,61 70,58 70,51 L70,42 L54,49 Z" />
+
+    <!-- Cap Tassel & Cord -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M72,37 L78,44 L78,54 C77,55 75,55 75,54 L75,45 L71,38 Z" />
+
+    <!-- AI Sparkle / Star (Top-Right) -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M81,25 C81,28 83,30 86,30 C83,30 81,32 81,35 C81,32 79,30 76,30 C79,30 81,28 81,25 Z" />
+
+    <!-- Open Book Left Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,65 C44,63 35,64 30,67 L30,81 C35,78 44,77 52,79 Z" />
+
+    <!-- Open Book Right Page -->
+    <path
+        android:fillColor="#E0E7FF"
+        android:pathData="M56,65 C64,63 73,64 78,67 L78,81 C73,78 64,77 56,79 Z" />
+
+    <!-- Open Book Center Spine -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M53,64 L55,64 L55,80 L53,80 Z" />
+
+    <!-- Tech Circuit Dot on Left Page -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M38,72 A2,2 0 1,0 42,72 A2,2 0 1,0 38,72" />
+
+    <!-- Tech Circuit Dot on Right Page -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M66,72 A2,2 0 1,0 70,72 A2,2 0 1,0 66,72" />
+</vector>
+
+

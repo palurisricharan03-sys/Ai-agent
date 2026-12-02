@@ -1,0 +1,7 @@
+{
+  "name": "Tech Learn AI",
+  "description": "AI-powered student learning platform for doubts, subjects, languages, video learning, and problem solving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
